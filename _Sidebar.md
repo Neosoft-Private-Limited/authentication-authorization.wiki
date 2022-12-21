@@ -6,5 +6,5 @@
 * [Azure]()
 * [Auth0]()
 * [KeyCloak]()
-#### [Error Pages](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Supported-IAM-IDP)
+#### [Error Pages](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/ErrorPage)
 
