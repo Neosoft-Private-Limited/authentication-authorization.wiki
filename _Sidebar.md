@@ -4,6 +4,7 @@
 ## Backend API (.NET Core 6.0)
 ### [Supported IAM/IDP](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Supported-IAM-IDP)
 * [Azure]()
-* [Auth0]
-* [KeyCloak]
+* [Auth0]()
+* [KeyCloak]()
+#### [Error Pages](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Supported-IAM-IDP)
 
