@@ -8,6 +8,6 @@ In order to work and test authentication and authorization in backend API, we ha
 Just click on Authorize and there would be a pop up.
 ![Auth in swagger](https://user-images.githubusercontent.com/92164758/208871461-11c4c848-9160-493b-9761-529923c62c25.png)
 
-Enter access token along with `Bearer` keyword followed by <space>. 
+Enter access token along with `Bearer` keyword followed by a `<space>`. 
 > Ex: `Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6Ii1LSTNROW5OUjdi...`
 
