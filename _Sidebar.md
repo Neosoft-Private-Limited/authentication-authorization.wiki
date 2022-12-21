@@ -1,4 +1,4 @@
-# [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki)
+# [Home](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki)
 
 ## Frontend UI (React-TypeScript)
 ## Backend API (.NET Core 6.0)
