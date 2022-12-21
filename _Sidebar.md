@@ -1,7 +1,7 @@
 # [Home](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki)
 
 ## Frontend UI (React-TypeScript)
-* [AuthGuard](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/AuthGuard)
+* [AuthGuard](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard)
 
 ## [Backend API (.NET Core 6.0)](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/backend-api)
 ### [Supported IAM/IDP](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/Supported-IAM-IDP)
