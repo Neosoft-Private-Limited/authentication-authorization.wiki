@@ -1,4 +1,4 @@
-What is Authentication and Authorization
+# What is Authentication and Authorization?
 
 **Authentication** is the process of validating user credentials and authorization is the process of checking privileges for a user to access specific modules in an application.
 
