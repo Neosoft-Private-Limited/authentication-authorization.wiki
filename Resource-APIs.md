@@ -1,0 +1,1 @@
+We have a Resource APIs tab, in that we are having different-different resources and for every resource we have some operations and for some of those operations we have permission and for some we do not have
