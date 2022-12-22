@@ -27,5 +27,17 @@
 
 with the help of permission helper we can get access token from local storage and retrives the user details, add some permission and scopes based on resources on it.
 eg:
-#Read access token fom local storage.
+#Read access token from local storage.
+```react 
+
+let user: any =
+    localStorage.getItem(
+      "oidc.user:https://login.microsoftonline.com/1e3bab2c-ff49-4d6c-827a-5017e6fd859c:93220d6d-a71a-4e6f-9919-49ab354c35a0"
+    ) || undefined;
+  if (user) {
+    user = JSON.parse(user);
+  }
+  return user?.id_token;
+
+```
 
