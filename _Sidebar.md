@@ -1,4 +1,4 @@
-# [Home](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Clean-Architecture-Layers)
+# [Home](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki)
 
 ## Frontend UI (React-TypeScript)
 * [AuthGuard](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard)
