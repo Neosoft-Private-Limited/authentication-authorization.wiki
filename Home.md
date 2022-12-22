@@ -8,3 +8,5 @@ A _simple example of authentication_ is entering a username and password when yo
 
 
 In this project, we have implemented **Frontend, Backend and Authentication-Authorization**. We have used **.NET Core(v6.0) as backend API** & **React as frontend** and different **IAM(Identity & Access Management)/IDP(Identity Provider) tools for Authentication-Authorization**.
+
+![AuthHome](https://user-images.githubusercontent.com/80381121/209068519-15bcdabc-162a-4a40-938c-554d4529b6ef.png)
