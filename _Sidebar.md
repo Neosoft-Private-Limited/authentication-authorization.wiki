@@ -11,5 +11,5 @@
 * [Azure]()
 * [Auth0]()
 * [KeyCloak]()
-#### [Error Pages](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/ErrorPage)
+### [Error Pages](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/ErrorPage)
 
