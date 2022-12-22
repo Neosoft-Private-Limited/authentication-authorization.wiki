@@ -23,7 +23,7 @@
 
 
 
-## Permission helper
+## Permission Helper
 
 with the help of permission helper we can get access token from local storage and retrives the user details, add some permission and scopes based on resources on it.
 eg:
