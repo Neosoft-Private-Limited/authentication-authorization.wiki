@@ -1,3 +1,5 @@
+What is Authentication and Authorization
+
 **Authentication** is the process of validating user credentials and authorization is the process of checking privileges for a user to access specific modules in an application.
 
 A _simple example of authentication_ is entering a username and password when you log in to any website. These credentials are verified from the database or any other alternative, if it exists then the user is a valid candidate for the next Process-Authorization.
