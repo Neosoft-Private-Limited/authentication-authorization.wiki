@@ -1,0 +1,2 @@
+## Setting up a React application
+The first requirement is to [sign up for the developer edition of Okta](https://developer.okta.com/signup/). This gives us access to the [admin dashboard](https://developer.okta.com/login/) where we will create the sign-in method and our application type — in our case, a single-page application (SPA).
