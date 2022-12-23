@@ -12,7 +12,7 @@
 * [Invalid Token](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/invalid-token)
 
 ### [Supported IAM/IDP](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/Supported-IAM-IDP)
-* [Azure]()
+* [Azure](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/Azure)
 * [Auth0]()
 * [KeyCloak]()
 * [Okta]()
