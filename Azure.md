@@ -27,8 +27,8 @@ _**Code snippet of configuration in our application**_
 ```bash
 const AZURE_ACTIVE_DIRECTORY_CONFIG = {
   authority:
-    "https://login.microsoftonline.com/1e3bab2c-ff49-4d6c-827a-5017e6fd859c",
-  client_id: "93220d6d-a71a-4e6f-9919-49ab354c35a0",
+    "https://login.microsoftonline.com/1e3bab2c-ff49-4d6c-827a-xxxxxxxxxxx",
+  client_id: "93220d6d-a71a-4e6f-9919-xxxxxxxxxxxx",
   redirect_uri: "http://localhost:3000/callback",
   scope: "openid profile email",
 };
