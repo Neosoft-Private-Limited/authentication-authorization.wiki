@@ -5,7 +5,7 @@
 * [Permission Helper](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#Permission-Helper)
 * [OIDC Configuration](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#OIDC-Config)
 * [Dev Mode](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/Dev-Mode)
-* [User Mode](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/user-mode)
+* [User Mode](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/User-Mode)
 
 
 ## [Backend API (.NET Core 6.0)](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/backend-api)
