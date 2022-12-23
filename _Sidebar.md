@@ -1,6 +1,6 @@
 # [Home](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki)
 
-## Frontend UI (React-TypeScript)
+## [Frontend UI (React-TypeScript)](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki)
 * [AuthGuard](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard)
 * [Permission Helper](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#Permission-Helper)
 * [OIDC Configuration](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#OIDC-Config)
