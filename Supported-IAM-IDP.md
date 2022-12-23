@@ -12,4 +12,12 @@ Identity and access management (IAM or IdAM for short) is a way to tell who a us
 
 ![IDPIAM](https://user-images.githubusercontent.com/92291258/209277134-cbf7cc59-3cc9-4a60-90d5-19a846317f99.png)
 
+**We have four IDP/IAM support in this project as of now**
+1. AzureAD
+2. Okta
+3. KeyCloak
+4. Auth0
+
+
+
 
