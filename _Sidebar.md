@@ -3,7 +3,7 @@
 ## Frontend UI (React-TypeScript)
 * [AuthGuard](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard)
 * [Permission Helper](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#Permission-Helper)
-* [OIDC Config](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#OIDC-Config)
+* [OIDC Configuration](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/AuthGuard#OIDC-Config)
 
 ## [Backend API (.NET Core 6.0)](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/backend-api)
 * [Introduction](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/backend-api)
