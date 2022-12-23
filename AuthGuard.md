@@ -44,3 +44,6 @@ let user: any =
 
 ## OIDC Config
 
+_What’s an authProvider?_ 
+Just like a _dataProvider_, an _authProvider_ is an object that handles authentication and authorization logic. It exposes methods that react-admin calls when needed, and that you can call manually through specialized hooks.
+
