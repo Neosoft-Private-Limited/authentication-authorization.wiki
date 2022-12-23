@@ -9,6 +9,7 @@
 * [Introduction](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/backend-api)
 * [JWT Configuration](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/JWT-Configuration)
 * [Permission Middleware](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/permission-middleware)
+* [Invalid Token](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/invalid-token)
 
 ### [Supported IAM/IDP](https://github.com/NeoSOFT-Technologies/authentication-authorization/wiki/Supported-IAM-IDP)
 * [Azure]()
