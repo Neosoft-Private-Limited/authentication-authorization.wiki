@@ -38,6 +38,6 @@ function isChildren(children: any, protect: any, authorized: any) {
 ```
 ### Error Page
 
-We are trying to access ViewOrder page and we are not authorized to access that resource
+We are trying to access DeleteCategory page and we are not authorized to access that resource
 
-![errorPage](https://user-images.githubusercontent.com/92291258/208841550-afa508ee-38b7-486e-9122-f76e9877278c.png)
+![DeleteCategory](https://user-images.githubusercontent.com/92291258/209274105-0a31feca-fbd5-40cf-a493-e65e0b7c101a.png)
